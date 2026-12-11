@@ -24,14 +24,16 @@
 <tr>
 <td width="62%" valign="top">
 
-¡Hola! Soy **Sergio Gómez Gort**, desarrollador de software enfocado en crear herramientas, automatizaciones y proyectos de código abierto.
+¡Hola! Soy **Sergio Gómez Gort**, desarrollador independiente y creador de aplicaciones, juegos, bots y herramientas digitales.
 
-Me interesa especialmente el desarrollo backend con **JavaScript y Node.js**, la arquitectura modular y los bots para plataformas de mensajería. Disfruto transformar ideas en proyectos mantenibles, documentados y útiles para otras personas.
+Actualmente trabajo en proyectos que combinan **JavaScript, Node.js, Godot y Android**, con especial interés en automatización, inteligencia artificial, experiencias móviles y desarrollo de software modular.
 
-- ⚙️ **Construyendo:** [Ado-Bot](https://github.com/SergioOficial/ado-bot), un proyecto de bot para WhatsApp.
-- 🧩 **Desarrollando:** [Ado-Baileys](https://github.com/SergioOficial/ado-baileys), librería relacionada con ese ecosistema.
-- 🧠 **Explorando:** automatización, inteligencia artificial y diseño de sistemas.
-- 🤝 **Colaboración:** abierto a contribuciones y proyectos Open Source.
+- 🤖 **Bots y automatización:** sigo desarrollando [Ado-Bot](https://github.com/SergioOficial/ado-bot), con nuevos comandos y funciones para WhatsApp, junto a [Ado-Baileys](https://github.com/SergioOficial/ado-baileys).
+- 🎮 **Videojuegos:** estoy construyendo [Geometry Cubano](https://github.com/SergioOficial/geometry-cubano) y su editor independiente de mundos.
+- 📱 **Aplicaciones Android:** trabajo en [Ado-IA](https://github.com/SergioOficial/Ado-IA) y [Repost](https://github.com/SergioOficial/Repost).
+- 🐜 **Desarrollo de juegos:** continúo ampliando [Ant Empire](https://github.com/SergioOficial/Ant-Empire), con recursos visuales y mejoras para el juego.
+- 🧪 **Otros proyectos:** también desarrollo [Yotsuba-Nakano-Bot](https://github.com/SergioOficial/Yotsuba-Nakano-Bot) y experimento con nuevas integraciones y APIs.
+- 🌎 **Open Source:** me gusta construir, probar, documentar y mejorar proyectos que puedan seguir creciendo.
 
 </td>
 <td width="38%" align="center" valign="middle">
@@ -57,8 +59,14 @@ Me interesa especialmente el desarrollo backend con **JavaScript y Node.js**, la
 
 | Proyecto | Descripción |
 |:--|:--|
-| [Ado-Bot](https://github.com/SergioOficial/ado-bot) | Bot de WhatsApp con enfoque modular y extensible. Consulta el repositorio para conocer sus funciones y requisitos actuales. |
-| [Ado-Baileys](https://github.com/SergioOficial/ado-baileys) | Paquete basado en Baileys que reúne la integración principal y utilidades adicionales. |
+| [Geometry Cubano](https://github.com/SergioOficial/geometry-cubano) | Videojuego de plataformas rítmicas con identidad cubana. Cuenta con versión web y APK Android Release firmada. |
+| [Geometry Cubano Editor](https://github.com/SergioOficial/geometry-cubano-editor) | Editor independiente para crear, probar e intercambiar mundos mediante archivos `.gcw`. También dispone de versión web y APK firmada. |
+| [Ado-Bot](https://github.com/SergioOficial/ado-bot) | Bot de WhatsApp modular; desarrollo de comandos para administrar y publicar contenido en chats y canales. |
+| [Ado-Baileys](https://github.com/SergioOficial/ado-baileys) | Librería y utilidades para la conexión e integración con WhatsApp mediante Baileys. |
+| [Ado-IA](https://github.com/SergioOficial/Ado-IA) | Aplicación Android centrada en la experiencia de inteligencia artificial. |
+| [Repost](https://github.com/SergioOficial/Repost) | Proyecto de aplicación Android que continúa recibiendo actualizaciones. |
+| [Ant Empire](https://github.com/SergioOficial/Ant-Empire) | Videojuego en desarrollo con recursos gráficos propios, criaturas y mejoras progresivas. |
+| [Yotsuba-Nakano-Bot](https://github.com/SergioOficial/Yotsuba-Nakano-Bot) | Bot experimental con integraciones de APIs y funciones multimedia. |
 
 <img src="./assets/divider.svg" width="100%" alt=""/>
 
